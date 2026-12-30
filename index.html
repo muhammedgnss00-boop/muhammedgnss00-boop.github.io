@@ -1,2 +1,205 @@
 <!DOCTYPE html>
-<html lang="tr"><meta charset="utf-8"><title>Muhammed Güneş - CV</title><meta http-equiv="refresh" content="0;url=Muhammed-Gunes-CV-yeni.pdf"><a href="Muhammed-Gunes-CV-yeni.pdf">CV</a></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammed Güneş CV</title>
+<meta name="claude:search" content="Web tasarımı ve kodlama öğrencisinin özgeçmişi (CV). İletişim bilgileri, hakkında yazısı, eğitim, projeler, teknik beceriler, sertifikalar ve ilgi alanlarını gösterir. Açık zeminli, koyu yazılı, iki sütunlu ve yazdırılabilir sade bir CV sayfası.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Düzen: üstte kimlik şeridi, solda dar bilgi sütunu, sağda geniş ana sütun. Yazdırınca A4'e sığar. */
+:root{
+  --bg:#F2F5F8;
+  --paper:#FFFFFF;
+  --ink:#1B2A41;
+  --muted:#52606F;
+  --line:#D9E0E7;
+  --accent:#1F7A5C;
+  --accent-soft:#E2F1EB;
+  --side:#EEF3F7;
+  --display:"Outfit",system-ui,sans-serif;
+  --body:"Nunito Sans",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;padding:24px 16px}
+h1,h2,h3{font-family:var(--display);line-height:1.2;text-wrap:balance}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sheet{max-width:1000px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(27,42,65,.08);overflow:hidden}
+.top{display:flex;align-items:center;gap:24px;padding:28px 32px;background:var(--accent-soft);border-bottom:3px solid var(--accent)}
+.top img{width:96px;height:120px;object-fit:cover;border-radius:6px;border:2px solid var(--paper);flex:none}
+.top h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:600;letter-spacing:.01em}
+.top p{color:var(--muted);font-size:1.1rem;margin-top:2px}
+.cols{display:grid;grid-template-columns:290px 1fr}
+aside{background:var(--side);padding:26px 24px;border-right:1px solid var(--line);display:grid;gap:26px;align-content:start}
+main{padding:26px 32px;display:grid;gap:26px;align-content:start}
+h2{font-size:.95rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);padding-bottom:6px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.contact{list-style:none;display:grid;gap:10px;font-size:.95rem}
+.contact small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.contact span,.contact a{word-break:break-word}
+.skills,.plain{list-style:none;display:grid;gap:7px;font-size:.96rem}
+.skills li{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dots{display:inline-flex;gap:4px;flex:none}
+.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--accent);display:block}
+.dots i.on{background:var(--accent)}
+.dots i.half{background:linear-gradient(90deg,var(--accent) 50%,transparent 50%)}
+.plain li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:middle}
+.lang{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.96rem}
+.lang + .lang{margin-top:7px}
+.item{display:grid;gap:3px}
+.item + .item{margin-top:16px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:baseline}
+.row h3{font-size:1.12rem;font-weight:600}
+.row time{color:var(--accent);font-weight:700;font-size:.92rem;white-space:nowrap}
+.sub{color:var(--muted);font-size:.92rem}
+.item ul{list-style:none;display:grid;gap:3px;margin-top:3px}
+.item li::before{content:"•";color:var(--accent);margin-right:8px}
+.certs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:.96rem}
+.certs li::before{content:"•";color:var(--accent);margin-right:8px}
+.actions{max-width:1000px;margin:16px auto 0;display:flex;justify-content:center}
+.actions button{min-height:44px;padding:10px 22px;background:var(--accent);color:#fff;border:0;border-radius:8px;font:700 1rem var(--body);cursor:pointer}
+.actions button:hover{background:#186248}
+@media (max-width:760px){
+  .top{flex-direction:column;align-items:flex-start;padding:22px}
+  .cols{grid-template-columns:1fr}
+  aside{border-right:0;border-bottom:1px solid var(--line)}
+  main{padding:22px}
+  .certs{grid-template-columns:1fr}
+}
+@media print{
+  body{background:#fff;padding:0;font-size:12.5px}
+  .sheet{border:0;box-shadow:none;border-radius:0}
+  .actions{display:none}
+  .cols{grid-template-columns:240px 1fr}
+  aside,.top{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .item,.top{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<article class="sheet">
+  <header class="top">
+    <img src="data:image/jpeg;base64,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" alt="Muhammed Güneş'in fotoğrafı" width="96" height="120">
+    <div>
+      <h1>Muhammed Güneş</h1>
+      <p>Web Tasarımı ve Kodlama Öğrencisi</p>
+    </div>
+  </header>
+  <div class="cols">
+    <aside>
+      <section>
+        <h2>İletişim</h2>
+        <ul class="contact">
+          <li><small>Telefon</small><a href="tel:+905421381240">0542 138 12 40</a></li>
+          <li><small>E-posta</small><a href="mailto:260051039@bingol.edu.tr">260051039@bingol.edu.tr</a></li>
+          <li><small>Konum</small><span>Malatya</span></li>
+          <li><small>GitHub</small><a href="https://github.com/muhammedgnss00-boop">github.com/muhammedgnss00-boop</a></li>
+          <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/muhammed-g%C3%BCne%C5%9F-a60494448">linkedin.com/in/muhammed-güneş-a60494448</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Teknik beceriler</h2>
+        <ul class="skills">
+          <li><span>HTML / CSS</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          <li><span>JavaScript</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          <li><span>C#</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          <li><span>Go</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          <li><span>SQL / Veritabanı</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          <li><span>MS Access</span><span class="dots" role="img" aria-label="5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Araçlar</h2>
+        <ul class="plain">
+          <li>Visual Studio / VS Code</li>
+          <li>Git &amp; GitHub</li>
+          <li>Microsoft Office (Word, Excel, Access)</li>
+          <li>Figma (UI/UX taslak)</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Kişisel beceriler</h2>
+        <ul class="plain">
+          <li>Takım çalışması</li>
+          <li>Problem çözme</li>
+          <li>Hızlı öğrenme</li>
+          <li>Zaman yönetimi</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Diller</h2>
+        <div class="lang"><span>Türkçe</span><span class="sub">Ana dil</span></div>
+        <div class="lang"><span>İngilizce</span><span class="sub"><span class="dots" role="img" aria-label="4,5 / 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="half"></i></span> Orta</span></div>
+      </section>
+    </aside>
+    <main>
+      <section>
+        <h2>Hakkımda</h2>
+        <p>Bingöl Üniversitesi Web Tasarımı ve Kodlama bölümünde öğrenim görmekteyim. Web geliştirme, kullanıcı deneyimi tasarımı ve veritabanı alanlarında temel bilgi ve uygulama deneyimine sahibim. Malatya'daki firmalarda staj fırsatları arıyor, öğrendiklerimi gerçek projelerde uygulamak istiyorum.</p>
+      </section>
+      <section>
+        <h2>Eğitim</h2>
+        <div class="item">
+          <div class="row"><h3>Web Tasarımı ve Kodlama (Ön Lisans)</h3><time>2026 – Devam ediyor</time></div>
+          <div class="sub">Bingöl Üniversitesi</div>
+          <ul><li>Dersler: C# ile Programlama Temelleri, Web Programlama ve Ağ Teknolojileri (Go &amp; JavaScript), Veritabanı Yönetim Sistemleri, Kullanıcı Deneyimi Tasarımı ve Web Ortamları, Temel Bilgi Teknolojileri</li></ul>
+        </div>
+      </section>
+      <section>
+        <h2>Projeler</h2>
+        <div class="item">
+          <div class="row"><h3>Kişisel Portfolyo Web Sitesi</h3><time>2026</time></div>
+          <div class="sub">HTML, CSS, JavaScript</div>
+          <ul><li>Mobil uyumlu (responsive), sade ve hızlı yüklenen kişisel tanıtım sitesi tasarladım.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><h3>Veritabanı Yönetim Uygulaması</h3><time>2026</time></div>
+          <div class="sub">SQL, Microsoft Access</div>
+          <ul><li>Tablolar arası ilişkileri, sorguları ve formları içeren bir veritabanı tasarladım.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><h3>Konsol Tabanlı C# Uygulaması</h3><time>2026</time></div>
+          <div class="sub">C#</div>
+          <ul><li>Döngüler, diziler ve metotlar kullanarak menü tabanlı bir uygulama geliştirdim.</li></ul>
+        </div>
+        <div class="item">
+          <div class="row"><h3>Go ile Görev Listesi (To-Do) API'si</h3><time>2026</time></div>
+          <div class="sub">Go, net/http, JSON</div>
+          <ul><li>Görev ekleme, listeleme ve silme işlemlerini yapan basit bir REST API geliştirdim.</li></ul>
+        </div>
+      </section>
+      <section>
+        <h2>Staj / Deneyim</h2>
+        <div class="item">
+          <div class="row"><h3>Staj Pozisyonu Aranıyor</h3><time>2026</time></div>
+          <div class="sub">Malatya</div>
+          <ul><li>Anlaşmalı firmalarda web geliştirme stajı yapmayı hedefliyorum.</li></ul>
+        </div>
+      </section>
+      <section>
+        <h2>Sertifikalar</h2>
+        <p class="sub" style="margin-bottom:8px">BTK Akademi Katılım Sertifikaları</p>
+        <ul class="certs">
+          <li>Anthropic Claude</li><li>Gamma</li>
+          <li>Yapay Zekaya Giriş</li><li>Manus AI</li>
+          <li>Yapay Zeka Uygulamaları</li><li>NotebookLM</li>
+          <li>ChatGPT</li><li>Kling AI</li>
+          <li>Yapay Zekâ ile Görsel Sentez</li><li>Üretken Yapay Zekâ ile Sunum Hazırlama</li>
+          <li>Araştırmada Üretken Yapay Zekâ Kullanımı</li>
+        </ul>
+      </section>
+      <section>
+        <h2>İlgi alanları</h2>
+        <p>Web tasarımı, kullanıcı arayüzü (UI/UX), yazılım geliştirme, yeni teknolojiler</p>
+      </section>
+    </main>
+  </div>
+</article>
+<div class="actions"><button type="button" onclick="try{window.print()}catch(e){}">PDF olarak kaydet / yazdır</button></div>
+</body>
+</html>
